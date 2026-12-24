@@ -9,7 +9,6 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Great+Vibes&display=swap"
     rel="stylesheet"
-    
   />
   <style>
     :root {
@@ -255,35 +254,6 @@
       color: #1f140c;
     }
 
-    /* Action bar below the card */
-    .actions {
-      margin-top: 18px;
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-
-    .btn {
-      appearance: none;
-      border: 1.5px solid #d6b27c;
-      background: #4e341e;
-      color: #f6e7cb;
-      font-family: "Cinzel", Georgia, serif;
-      font-size: 0.85rem;
-      font-weight: 600;
-      letter-spacing: 0.8px;
-      padding: 10px 20px;
-      border-radius: 3px;
-      cursor: pointer;
-      transition: background 0.2s ease, transform 0.15s ease;
-    }
-
-    .btn:hover {
-      background: #67462a;
-      transform: translateY(-1px);
-    }
-
     @media (max-width: 480px) {
       .card {
         padding: 10px;
@@ -317,10 +287,6 @@
       .card-wrapper {
         max-width: 100%;
         box-shadow: none;
-      }
-
-      .actions {
-        display: none;
       }
     }
   </style>
@@ -435,9 +401,5 @@
       </div>
     </section>
   </main>
-
-  <div class="actions">
-    <button type="button" class="btn" onclick="window.print()">Print / Save as PDF</button>
-  </div>
 </body>
 </html>
