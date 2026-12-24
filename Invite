@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Invitation — Kashif Khan & Arshiya Bi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Great+Vibes&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --ink: #2b1d12;
+      --ink-soft: #4a3525;
+      --border: #4e341e;
+      --parchment-light: #e7cda2;
+      --parchment-mid: #d6b27c;
+      --parchment-dark: #be945b;
+      --bg-page: #2b211a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top, #3d2f24 0%, #241a13 70%, #1a120d 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 14px 40px;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      color: var(--ink);
+    }
+
+    .card-wrapper {
+      width: 100%;
+      max-width: 600px;
+      box-shadow:
+        0 24px 55px rgba(0, 0, 0, 0.55),
+        0 6px 18px rgba(0, 0, 0, 0.35);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .card {
+      position: relative;
+      padding: 18px;
+      background:
+        radial-gradient(ellipse at 20% 15%, rgba(255, 244, 220, 0.45), transparent 55%),
+        radial-gradient(ellipse at 85% 85%, rgba(160, 114, 58, 0.38), transparent 58%),
+        radial-gradient(ellipse at 50% 45%, rgba(255, 238, 200, 0.25), transparent 70%),
+        repeating-linear-gradient(
+          27deg,
+          rgba(110, 74, 34, 0.04) 0px,
+          rgba(110, 74, 34, 0.04) 2px,
+          transparent 2px,
+          transparent 7px
+        ),
+        linear-gradient(155deg, var(--parchment-light) 0%, var(--parchment-mid) 48%, var(--parchment-dark) 100%);
+    }
+
+    .card-frame {
+      position: relative;
+      border: 2.5px solid var(--border);
+      padding: 26px 26px 32px;
+      text-align: center;
+      overflow: hidden;
+      background: rgba(255, 243, 218, 0.08);
+      box-shadow: inset 0 0 28px rgba(92, 60, 28, 0.18);
+    }
+
+    /* Corner floral flourishes */
+    .corner-flourish {
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      pointer-events: none;
+      fill: var(--border);
+      opacity: 0.92;
+    }
+
+    .corner-tl {
+      top: 0;
+      left: 0;
+    }
+
+    .corner-br {
+      bottom: 0;
+      right: 0;
+      transform: rotate(180deg);
+    }
+
+    .bismillah {
+      position: relative;
+      z-index: 1;
+      font-style: italic;
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--ink-soft);
+      margin-bottom: 4px;
+    }
+
+    .arch-heading {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 340px;
+      height: 76px;
+      margin: -4px auto 0;
+      display: block;
+    }
+
+    .arch-heading text {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 27px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      fill: var(--ink);
+    }
+
+    .parents-name {
+      font-size: 1.22rem;
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: 0.3px;
+      margin-top: -6px;
+    }
+
+    .address-line {
+      font-size: 0.98rem;
+      font-style: italic;
+      font-weight: 600;
+      margin-top: 2px;
+      color: var(--ink-soft);
+    }
+
+    .invite-lead {
+      font-size: 1.08rem;
+      font-style: italic;
+      font-weight: 600;
+      line-height: 1.38;
+      margin: 14px auto 8px;
+      max-width: 410px;
+    }
+
+    .couple-name {
+      font-family: "Great Vibes", "Cormorant Garamond", cursive;
+      font-size: 2.75rem;
+      font-weight: 400;
+      color: #1f140c;
+      line-height: 1.2;
+      margin: 8px 0 4px;
+      text-shadow: 0 1px 0 rgba(255, 240, 210, 0.5);
+    }
+
+    .couple-name .degree {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      font-style: normal;
+      letter-spacing: 0.5px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+
+    .work-line {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      margin-bottom: 8px;
+    }
+
+    .lineage {
+      font-size: 0.98rem;
+      font-style: italic;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--ink-soft);
+    }
+
+    .with-divider {
+      font-size: 1.15rem;
+      font-style: italic;
+      font-weight: 700;
+      margin: 10px 0 4px;
+    }
+
+    .insha-allah {
+      font-size: 1.12rem;
+      font-style: italic;
+      font-weight: 700;
+      margin-top: 14px;
+    }
+
+    .date-line {
+      font-size: 1.28rem;
+      font-style: italic;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .event-block {
+      margin-top: 12px;
+      font-size: 1.15rem;
+      font-style: italic;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    .event-block strong {
+      font-weight: 700;
+      color: #1f140c;
+    }
+
+    .venue-name {
+      font-size: 1.26rem;
+      font-weight: 700;
+      font-style: italic;
+      color: #1f140c;
+      margin-top: 2px;
+    }
+
+    .venue-address {
+      font-size: 1.02rem;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--ink-soft);
+      max-width: 440px;
+      margin: 2px auto 0;
+    }
+
+    .compliments {
+      margin-top: 20px;
+      font-size: 1.08rem;
+      font-style: italic;
+      font-weight: 600;
+      line-height: 1.38;
+      position: relative;
+      z-index: 1;
+    }
+
+    .compliments .label {
+      font-weight: 700;
+      color: #1f140c;
+    }
+
+    /* Action bar below the card */
+    .actions {
+      margin-top: 18px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1.5px solid #d6b27c;
+      background: #4e341e;
+      color: #f6e7cb;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      padding: 10px 20px;
+      border-radius: 3px;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      background: #67462a;
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 10px;
+      }
+
+      .card-frame {
+        padding: 20px 14px 26px;
+      }
+
+      .corner-flourish {
+        width: 82px;
+        height: 82px;
+      }
+
+      .couple-name {
+        font-size: 2.2rem;
+      }
+
+      .arch-heading text {
+        font-size: 24px;
+      }
+    }
+
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+        display: block;
+      }
+
+      .card-wrapper {
+        max-width: 100%;
+        box-shadow: none;
+      }
+
+      .actions {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card-wrapper">
+    <section class="card" aria-label="Wedding Invitation">
+      <div class="card-frame">
+        <!-- Top-Left Floral Corner -->
+        <svg class="corner-flourish corner-tl" viewBox="0 0 120 120" aria-hidden="true">
+          <path d="M4,4 C30,6 44,24 52,46 C38,34 22,28 4,24 Z" opacity="0.22" />
+          <path
+            d="M8,6 Q28,12 40,34 T68,62 M10,10 Q6,36 22,56 T50,82 M20,24 Q34,14 48,18 M32,40 Q48,26 60,32 M22,48 Q12,62 18,76"
+            fill="none"
+            stroke="#4e341e"
+            stroke-width="2.2"
+            stroke-linecap="round"
+          />
+          <circle cx="48" cy="18" r="4.5" />
+          <circle cx="60" cy="32" r="4" />
+          <circle cx="18" cy="76" r="4" />
+          <circle cx="68" cy="62" r="3.5" />
+          <path d="M30,18 C36,8 46,10 42,20 C38,24 30,22 30,18 Z" />
+          <path d="M16,38 C6,42 8,54 18,50 C22,46 20,38 16,38 Z" />
+        </svg>
+
+        <!-- Bottom-Right Floral Corner -->
+        <svg class="corner-flourish corner-br" viewBox="0 0 120 120" aria-hidden="true">
+          <path d="M4,4 C30,6 44,24 52,46 C38,34 22,28 4,24 Z" opacity="0.22" />
+          <path
+            d="M8,6 Q28,12 40,34 T68,62 M10,10 Q6,36 22,56 T50,82 M20,24 Q34,14 48,18 M32,40 Q48,26 60,32 M22,48 Q12,62 18,76"
+            fill="none"
+            stroke="#4e341e"
+            stroke-width="2.2"
+            stroke-linecap="round"
+          />
+          <circle cx="48" cy="18" r="4.5" />
+          <circle cx="60" cy="32" r="4" />
+          <circle cx="18" cy="76" r="4" />
+          <circle cx="68" cy="62" r="3.5" />
+          <path d="M30,18 C36,8 46,10 42,20 C38,24 30,22 30,18 Z" />
+          <path d="M16,38 C6,42 8,54 18,50 C22,46 20,38 16,38 Z" />
+        </svg>
+
+        <p class="bismillah">
+          In the name of Allah the most beneficent<br />
+          and the most Merciful
+        </p>
+
+        <!-- Arched INVITATION Heading -->
+        <svg class="arch-heading" viewBox="0 0 360 80" aria-label="INVITATION">
+          <defs>
+            <path id="inviteArch" d="M 35,66 Q 180,14 325,66" />
+          </defs>
+          <text>
+            <textPath href="#inviteArch" startOffset="50%" text-anchor="middle">
+              INVITATION
+            </textPath>
+          </text>
+        </svg>
+
+        <p class="parents-name">Mrs. &amp; Mr. Haji Sarvar Khan</p>
+        <p class="address-line"># 421, 30th ‘A’ Cross, Tilaknagar, Jayanagar, Bengaluru-560 041.</p>
+
+        <p class="invite-lead">
+          Request the honor of your esteemed presence<br />
+          and blessings with family on the auspicious<br />
+          occasion of the marriage of our son
+        </p>
+
+        <h1 class="couple-name">Kashif Khan</h1>
+        <p class="work-line">Sun Rise Engineering Works</p>
+        <p class="lineage">
+          (Paternal Grand S/o Late Mr. Noor Khan Saheb<br />
+          Maternal Grand S/o Late Mr. Abdul Kareem Saheb)
+        </p>
+
+        <p class="with-divider">With</p>
+
+        <h2 class="couple-name">
+          Arshiya Bi A.K<span class="degree">B.com</span>
+        </h2>
+        <p class="lineage">(D/o Mr. Abdul Kudush</p>
+        <p class="address-line"># 531, 30th ‘B’ Cross, Tilaknagar, Jayanagar, Bengaluru-560 041.)</p>
+        <p class="lineage">
+          (Paternal Grand D/o Late Mr. Abdul Salam Saheb)<br />
+          (Maternal Grand D/o Late Mr. P. Satar Bhai Saheb)
+        </p>
+
+        <p class="insha-allah">Insha Allah</p>
+        <p class="date-line">on Friday the 7th of September 2018</p>
+
+        <div class="event-block">
+          <p><strong>Nikah :</strong> After Namaz E Asar</p>
+          <p class="venue-name">at Masjid-e Islamia</p>
+          <p class="venue-address">Tilaknagar, Jayanagar, Bengaluru-560 041.</p>
+        </div>
+
+        <div class="event-block">
+          <p><strong>Valima :</strong> 08-00 p.m. &nbsp;<strong>Dinner :</strong> Thereafter</p>
+          <p class="venue-name">at Jeevan Jyothi OAC Community Hall</p>
+          <p class="venue-address">
+            Christ School Road, Opp. Christ School, Near Sagar Automobile,<br />
+            Off. Bannerghatta Road, Bengaluru-560029.
+          </p>
+        </div>
+
+        <p class="compliments">
+          <span class="label">With Best Compliments from :</span><br />
+          Relatives &amp; Friends
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div class="actions">
+    <button type="button" class="btn" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+</body>
+</html>
