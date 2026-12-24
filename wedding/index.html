@@ -284,6 +284,19 @@
       margin-top: 2px;
     }
 
+    .venue-link {
+      color: var(--gold-deep);
+      text-decoration: none;
+      border-bottom: 1.5px dotted var(--gold);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .venue-link:hover,
+    .venue-link:focus {
+      color: var(--gold);
+      border-bottom: 1.5px solid var(--gold);
+    }
+
     .venue-address {
       font-size: 1.02rem;
       font-style: italic;
@@ -345,6 +358,10 @@
       .card-wrapper {
         max-width: 100%;
         box-shadow: none;
+      }
+
+      .venue-link {
+        border-bottom: none;
       }
     }
   </style>
@@ -492,7 +509,17 @@
 
         <div class="event-block">
           <p><strong>Valima :</strong> 01-00 PM to 07-00 PM &nbsp;<strong>Dinner :</strong> Thereafter at </p>
-          <p class="venue-name">Al Zara Mandi Arabian Restaurant - BTM Layout </p>
+          <p class="venue-name">
+            <a
+              class="venue-link"
+              href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x3bae15002281b64b:0x80c5eb38c4e1d89a?entry=s&sa=X&ved=2ahUKEwjf54yy-OuYAxWsUGwGHbImIMMQ4kB6BAgEEAA&hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Open location in Google Maps"
+            >
+              Al Zara Mandi Arabian Restaurant - BTM Layout &#x1F4CD;
+            </a>
+          </p>
           <p class="venue-address">
             Bilal Masjid Rd, New Gurappana Palya, Jayanagar 9th Block, Jayanagar, Bengaluru, Karnataka 560 029.
           </p>
