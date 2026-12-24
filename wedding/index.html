@@ -1,536 +1,194 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wedding Invitation — Yarab Baba &amp; Hajeera Banu I</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Great+Vibes&display=swap"
-    rel="stylesheet"
-  />
-  <style>
-    :root {
-      --ink: #1e3246;
-      --ink-soft: #35506b;
-      --gold: #b8860b;
-      --gold-deep: #8c6216;
-      --gold-bright: #d4af37;
-      --border: #b8923d;
-      --blue-light: #eef6fc;
-      --blue-mid: #d7eaf7;
-      --blue-soft: #c5e0f3;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Invitation — Yarab Baba &amp; Hajeera Banu I</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1e3246;--ink-soft:#35506b;--gold:#b8860b;--gold-deep:#8c6216;--gold-bright:#d4af37;--border:#b8923d;--blue-light:#eef6fc;--blue-mid:#d7eaf7;--blue-soft:#c5e0f3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:radial-gradient(circle at top,#dcecf8 0%,#b9d7ee 60%,#9fc3e0 100%);display:flex;justify-content:center;align-items:flex-start;padding:28px 14px 40px;font:600 1.08rem/1.4 "Cormorant Garamond",Georgia,serif;font-style:italic;color:var(--ink);text-align:center}
+.card{width:100%;max-width:600px;padding:18px;border-radius:6px;box-shadow:0 24px 55px rgba(30,50,70,.22);background:radial-gradient(ellipse at 20% 15%,rgba(255,255,255,.75),transparent 55%),radial-gradient(ellipse at 85% 85%,rgba(162,203,232,.45),transparent 58%),linear-gradient(155deg,var(--blue-light),var(--blue-mid) 50%,var(--blue-soft))}
+.frame{position:relative;overflow:hidden;border:2.5px solid var(--border);outline:1px solid rgba(184,146,61,.55);outline-offset:-8px;padding:30px 26px 34px;background:rgba(255,255,255,.35);box-shadow:inset 0 0 32px rgba(184,146,61,.12)}
+.frame>:not(.corner){position:relative;z-index:1}
+.corner{position:absolute;width:125px;height:125px;pointer-events:none}
+.tl{top:0;left:0}.tr{top:0;right:0;transform:scaleX(-1)}.bl{bottom:0;left:0;transform:scaleY(-1)}.br{bottom:0;right:0;transform:rotate(180deg)}
+.ar{font-family:Amiri,serif;font-style:normal;direction:rtl;color:var(--gold-deep);line-height:1.9}
+.bism{font-size:1.9rem;font-weight:700}
+.soft{color:var(--ink-soft)}
+.gold{color:var(--gold-deep);font-weight:700}
+.arch{display:block;width:100%;max-width:340px;margin:0 auto}
+.arch text{font:700 27px Cinzel,Georgia,serif;letter-spacing:2.5px}
+.lead{max-width:410px;margin:14px auto 8px}
+.name{font:400 2.85rem/1.3 "Great Vibes",cursive;color:var(--gold-deep);margin:6px 0 2px}
+.name small{font:700 1.05rem "Cormorant Garamond",serif;margin-left:6px}
+.with{font-family:Cinzel,serif;font-style:normal;letter-spacing:2px;color:var(--gold);margin:10px 0 4px}
+.divider{display:block;width:180px;height:24px;margin:14px auto}
+.date{width:210px;margin:14px auto 6px;padding:26px 10px 14px;border:2px solid var(--border);outline:1px solid var(--gold-bright);outline-offset:4px;border-radius:105px 105px 8px 8px;background:rgba(255,255,255,.55);color:var(--gold-deep);font-weight:700}
+.date span{display:block}
+.date .day{font:700 3.6rem/1.15 Cinzel,serif;color:var(--gold)}
+.count{display:flex;justify-content:center;gap:8px;margin:16px 0}
+.count div{width:66px;padding:10px 0 6px;border:1px solid var(--border);border-radius:33px 33px 6px 6px;background:rgba(255,255,255,.55);font-size:.85rem}
+.count b{display:block;font:700 1.3rem Cinzel,serif;color:var(--gold-deep)}
+.event{margin-top:16px;font-size:1.15rem}
+.event a{color:var(--gold-deep)}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}
+.btn{padding:9px 20px;border:1.5px solid var(--border);border-radius:30px;background:rgba(255,255,255,.6);color:var(--gold-deep);font-weight:700;text-decoration:none}
+.btn:hover,.btn:focus-visible{background:var(--ink);color:#fff}
+.dua{max-width:420px;margin:22px auto}
+.dua .ar{font-size:1.35rem}
+@media(max-width:480px){.card{padding:10px}.frame{padding:24px 14px 28px}.corner{width:82px;height:82px}.bism{font-size:1.5rem}.name{font-size:2.25rem}}
+@media print{body{background:none;padding:0}.card{box-shadow:none}.count,.actions{display:none}}
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      min-height: 100vh;
-      background:
-        radial-gradient(circle at top, #dcecf8 0%, #b9d7ee 60%, #9fc3e0 100%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 28px 14px 40px;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      color: var(--ink);
-    }
-
-    .card-wrapper {
-      width: 100%;
-      max-width: 600px;
-      box-shadow:
-        0 24px 55px rgba(30, 50, 70, 0.22),
-        0 6px 18px rgba(30, 50, 70, 0.14);
-      border-radius: 6px;
-      overflow: hidden;
-    }
-
-    .card {
-      position: relative;
-      padding: 18px;
-      background:
-        radial-gradient(ellipse at 20% 15%, rgba(255, 255, 255, 0.75), transparent 55%),
-        radial-gradient(ellipse at 85% 85%, rgba(162, 203, 232, 0.45), transparent 58%),
-        radial-gradient(ellipse at 50% 45%, rgba(255, 255, 255, 0.4), transparent 70%),
-        linear-gradient(155deg, var(--blue-light) 0%, var(--blue-mid) 50%, var(--blue-soft) 100%);
-    }
-
-    .card-frame {
-      position: relative;
-      border: 2.5px solid var(--border);
-      outline: 1px solid rgba(184, 146, 61, 0.55);
-      outline-offset: -8px;
-      padding: 30px 26px 34px;
-      text-align: center;
-      overflow: hidden;
-      background: rgba(255, 255, 255, 0.35);
-      box-shadow: inset 0 0 32px rgba(184, 146, 61, 0.12);
-    }
-
-    /* Corner floral flourishes */
-    .corner-flourish {
-      position: absolute;
-      width: 125px;
-      height: 125px;
-      pointer-events: none;
-      opacity: 0.92;
-      z-index: 0;
-    }
-
-    .corner-tl {
-      top: 0;
-      left: 0;
-    }
-
-    .corner-tr {
-      top: 0;
-      right: 0;
-      transform: scaleX(-1);
-    }
-
-    .corner-bl {
-      bottom: 0;
-      left: 0;
-      transform: scaleY(-1);
-    }
-
-    .corner-br {
-      bottom: 0;
-      right: 0;
-      transform: rotate(180deg);
-    }
-
-    /* Top Arabic Bismillah */
-    .bismillah-arabic {
-      position: relative;
-      z-index: 1;
-      font-family: "Amiri", "Traditional Arabic", serif;
-      font-size: 1.95rem;
-      font-weight: 700;
-      direction: rtl;
-      background: linear-gradient(135deg, #8c6216 0%, #d4af37 50%, #9b7019 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      line-height: 1.6;
-      margin-bottom: 2px;
-      filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.7));
-    }
-
-    .bismillah {
-      position: relative;
-      z-index: 1;
-      font-style: italic;
-      font-size: 0.95rem;
-      font-weight: 600;
-      line-height: 1.25;
-      color: var(--ink-soft);
-      margin-bottom: 4px;
-    }
-
-    .arch-heading {
-      position: relative;
-      z-index: 1;
-      width: 100%;
-      max-width: 340px;
-      height: 76px;
-      margin: -4px auto 0;
-      display: block;
-    }
-
-    .arch-heading text {
-      font-family: "Cinzel", Georgia, serif;
-      font-size: 27px;
-      font-weight: 700;
-      letter-spacing: 2.5px;
-      fill: url(#goldGradient);
-    }
-
-    .parents-name {
-      position: relative;
-      z-index: 1;
-      font-size: 1.26rem;
-      font-weight: 700;
-      font-style: italic;
-      letter-spacing: 0.3px;
-      margin-top: -6px;
-      color: var(--gold-deep);
-    }
-
-    .address-line {
-      position: relative;
-      z-index: 1;
-      font-size: 0.98rem;
-      font-style: italic;
-      font-weight: 600;
-      margin-top: 2px;
-      color: var(--ink-soft);
-    }
-
-    .invite-lead {
-      position: relative;
-      z-index: 1;
-      font-size: 1.08rem;
-      font-style: italic;
-      font-weight: 600;
-      line-height: 1.38;
-      margin: 14px auto 8px;
-      max-width: 410px;
-    }
-
-    .couple-name {
-      position: relative;
-      z-index: 1;
-      font-family: "Great Vibes", "Cormorant Garamond", cursive;
-      font-size: 2.85rem;
-      font-weight: 400;
-      background: linear-gradient(135deg, #8a6012 0%, #c99d2e 45%, #8c6216 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      line-height: 1.25;
-      margin: 6px 0 2px;
-      filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.65));
-    }
-
-    .couple-name .degree {
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 1.05rem;
-      font-weight: 700;
-      font-style: normal;
-      letter-spacing: 0.5px;
-      margin-left: 4px;
-      vertical-align: middle;
-      color: var(--gold-deep);
-    }
-
-    .lineage {
-      position: relative;
-      z-index: 1;
-      font-size: 0.98rem;
-      font-style: italic;
-      font-weight: 600;
-      line-height: 1.35;
-      color: var(--ink-soft);
-    }
-
-    .with-divider {
-      position: relative;
-      z-index: 1;
-      font-family: "Cinzel", Georgia, serif;
-      font-size: 1.05rem;
-      font-weight: 700;
-      letter-spacing: 2px;
-      color: var(--gold);
-      margin: 10px 0 4px;
-    }
-
-    .floral-divider {
-      position: relative;
-      z-index: 1;
-      width: 180px;
-      height: 24px;
-      margin: 10px auto 6px;
-      display: block;
-    }
-
-    .insha-allah {
-      position: relative;
-      z-index: 1;
-      font-size: 1.15rem;
-      font-style: italic;
-      font-weight: 700;
-      color: var(--gold-deep);
-      margin-top: 6px;
-    }
-
-    .date-line {
-      position: relative;
-      z-index: 1;
-      font-size: 1.3rem;
-      font-style: italic;
-      font-weight: 700;
-      color: var(--gold);
-      margin-top: 2px;
-    }
-
-    .event-block {
-      position: relative;
-      z-index: 1;
-      margin-top: 12px;
-      font-size: 1.15rem;
-      font-style: italic;
-      font-weight: 600;
-      line-height: 1.35;
-    }
-
-    .event-block strong {
-      font-weight: 700;
-      color: var(--gold-deep);
-    }
-
-    .venue-name {
-      font-size: 1.24rem;
-      font-weight: 700;
-      font-style: italic;
-      color: var(--gold-deep);
-      margin-top: 2px;
-    }
-
-    .venue-link {
-      color: var(--gold-deep);
-      text-decoration: none;
-      border-bottom: 1.5px dotted var(--gold);
-      transition: color 0.2s ease, border-color 0.2s ease;
-    }
-
-    .venue-link:hover,
-    .venue-link:focus {
-      color: var(--gold);
-      border-bottom: 1.5px solid var(--gold);
-    }
-
-    .venue-address {
-      font-size: 1.02rem;
-      font-style: italic;
-      font-weight: 600;
-      color: var(--ink-soft);
-      max-width: 440px;
-      margin: 2px auto 0;
-    }
-
-    .compliments {
-      margin-top: 20px;
-      font-size: 1.08rem;
-      font-style: italic;
-      font-weight: 600;
-      line-height: 1.38;
-      position: relative;
-      z-index: 1;
-    }
-
-    .compliments .label {
-      font-weight: 700;
-      color: var(--gold-deep);
-    }
-
-    @media (max-width: 480px) {
-      .card {
-        padding: 10px;
-      }
-
-      .card-frame {
-        padding: 24px 14px 28px;
-      }
-
-      .corner-flourish {
-        width: 82px;
-        height: 82px;
-      }
-
-      .bismillah-arabic {
-        font-size: 1.55rem;
-      }
-
-      .couple-name {
-        font-size: 2.25rem;
-      }
-
-      .arch-heading text {
-        font-size: 24px;
-      }
-    }
-
-    @media print {
-      body {
-        background: none;
-        padding: 0;
-        display: block;
-      }
-
-      .card-wrapper {
-        max-width: 100%;
-        box-shadow: none;
-      }
-
-      .venue-link {
-        border-bottom: none;
-      }
-    }
-  </style>
+body{perspective:1200px;overflow-x:hidden}
+.card{position:relative;z-index:1;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;animation:open 1.4s ease-out backwards;border-bottom:8px solid var(--border);border-right:3px solid var(--border)}
+@keyframes open{from{opacity:0;transform:rotateY(-70deg) scale(.85)}}
+.card::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:radial-gradient(circle at var(--x,30%) var(--y,10%),rgba(255,255,255,.35),transparent 40%)}
+.name,.bism{text-shadow:0 1px 0 #fff,0 2px 0 #d4af37,0 6px 10px rgba(30,50,70,.25)}
+.corner{filter:drop-shadow(3px 5px 3px rgba(30,50,70,.3))}
+.date{box-shadow:0 8px 0 var(--border),0 18px 22px rgba(30,50,70,.3);margin-bottom:18px;animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-7px) rotateY(12deg)}}
+.count div{box-shadow:0 5px 0 var(--border),0 10px 12px rgba(30,50,70,.2)}
+.count b.flip{animation:flip .5s ease-out}
+@keyframes flip{from{transform:perspective(200px) rotateX(-90deg)}}
+.btn{box-shadow:0 5px 0 var(--border),0 9px 12px rgba(30,50,70,.2);transition:transform .15s,box-shadow .15s}
+.btn:active{transform:translateY(5px);box-shadow:0 0 0 var(--border)}
+.petal{position:fixed;top:-20px;width:13px;height:17px;border-radius:80% 0 80% 0;pointer-events:none;z-index:0;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(60px,110vh,0) rotate3d(1,1,.5,720deg)}}
+@media(prefers-reduced-motion:reduce){.card,.date,.count b.flip{animation:none}.card{transform:none}.petal{display:none}}
+@media print{.card{transform:none;animation:none}.petal,.card::after{display:none}}
+</style>
 </head>
 <body>
-  <main class="card-wrapper">
-    <section class="card" aria-label="Wedding Invitation">
-      <div class="card-frame">
-        <!-- Shared SVG Definitions -->
-        <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-          <defs>
-            <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#8c6216" />
-              <stop offset="50%" stop-color="#d4af37" />
-              <stop offset="100%" stop-color="#9b7019" />
-            </linearGradient>
-            <g id="floralCorner">
-              <!-- Soft blue-gold vine stems -->
-              <path
-                d="M6,6 Q32,12 46,36 T78,66 M8,8 Q10,36 26,56 T54,84 M20,24 Q36,12 52,18 M34,40 Q52,26 66,34 M22,48 Q12,64 18,80"
-                fill="none"
-                stroke="#b8923d"
-                stroke-width="2"
-                stroke-linecap="round"
-              />
-              <!-- Leaves -->
-              <path d="M30,18 C36,8 46,10 42,20 C38,24 30,22 30,18 Z" fill="#7aa6c2" opacity="0.65" />
-              <path d="M16,38 C6,42 8,54 18,50 C22,46 20,38 16,38 Z" fill="#7aa6c2" opacity="0.65" />
-              <path d="M46,48 C54,42 62,48 56,56 C50,58 44,54 46,48 Z" fill="#8eb7d1" opacity="0.6" />
-              <!-- Flower 1 (Main Corner Blossom) -->
-              <g transform="translate(20, 20)">
-                <circle cx="0" cy="-8" r="5" fill="#d4af37" opacity="0.35" />
-                <circle cx="8" cy="-2" r="5" fill="#d4af37" opacity="0.35" />
-                <circle cx="5" cy="7" r="5" fill="#d4af37" opacity="0.35" />
-                <circle cx="-5" cy="7" r="5" fill="#d4af37" opacity="0.35" />
-                <circle cx="-8" cy="-2" r="5" fill="#d4af37" opacity="0.35" />
-                <circle cx="0" cy="0" r="3.5" fill="#b8860b" />
-              </g>
-              <!-- Flower 2 -->
-              <g transform="translate(52, 18)">
-                <circle cx="0" cy="-5" r="3.5" fill="#9cc3dd" />
-                <circle cx="5" cy="0" r="3.5" fill="#9cc3dd" />
-                <circle cx="0" cy="5" r="3.5" fill="#9cc3dd" />
-                <circle cx="-5" cy="0" r="3.5" fill="#9cc3dd" />
-                <circle cx="0" cy="0" r="2.2" fill="#d4af37" />
-              </g>
-              <!-- Flower 3 -->
-              <g transform="translate(18, 76)">
-                <circle cx="0" cy="-5" r="3.5" fill="#9cc3dd" />
-                <circle cx="5" cy="0" r="3.5" fill="#9cc3dd" />
-                <circle cx="0" cy="5" r="3.5" fill="#9cc3dd" />
-                <circle cx="-5" cy="0" r="3.5" fill="#9cc3dd" />
-                <circle cx="0" cy="0" r="2.2" fill="#d4af37" />
-              </g>
-              <!-- Golden buds -->
-              <circle cx="66" cy="34" r="3.2" fill="#b8923d" />
-              <circle cx="78" cy="66" r="2.8" fill="#b8923d" />
-              <circle cx="54" cy="84" r="2.5" fill="#b8923d" />
-            </g>
-          </defs>
-        </svg>
+<main class="card">
+<div class="frame">
+  <svg width="0" height="0" aria-hidden="true">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8c6216"/><stop offset=".5" stop-color="#d4af37"/><stop offset="1" stop-color="#9b7019"/>
+      </linearGradient>
+      <circle id="p" r="5"/>
+      <g id="corner">
+        <path d="M6 6Q32 12 46 36T78 66M8 8Q10 36 26 56T54 84M20 24Q36 12 52 18M34 40Q52 26 66 34M22 48Q12 64 18 80" fill="none" stroke="#b8923d" stroke-width="2" stroke-linecap="round"/>
+        <path d="M30 18C36 8 46 10 42 20C38 24 30 22 30 18ZM16 38C6 42 8 54 18 50C22 46 20 38 16 38ZM46 48C54 42 62 48 56 56C50 58 44 54 46 48Z" fill="#7aa6c2" opacity=".65"/>
+        <g transform="translate(20 20)" fill="#d4af37" opacity=".55"><use href="#p" y="-8"/><use href="#p" x="8" y="-2"/><use href="#p" x="5" y="7"/><use href="#p" x="-5" y="7"/><use href="#p" x="-8" y="-2"/><circle r="3.5" fill="#b8860b"/></g>
+        <g fill="#9cc3dd"><circle cx="52" cy="18" r="6"/><circle cx="18" cy="76" r="6"/></g>
+        <g fill="#d4af37"><circle cx="52" cy="18" r="2.5"/><circle cx="18" cy="76" r="2.5"/><circle cx="66" cy="34" r="3"/><circle cx="78" cy="66" r="3"/><circle cx="54" cy="84" r="2.5"/></g>
+      </g>
+      <g id="div">
+        <path d="M10 12H72M108 12H170" stroke="#b8923d" stroke-width="1.2"/>
+        <circle cx="90" cy="12" r="4" fill="#d4af37"/><circle cx="80" cy="12" r="2.5" fill="#9cc3dd"/><circle cx="100" cy="12" r="2.5" fill="#9cc3dd"/>
+      </g>
+    </defs>
+  </svg>
+  <svg class="corner tl" viewBox="0 0 120 120" aria-hidden="true"><use href="#corner"/></svg>
+  <svg class="corner tr" viewBox="0 0 120 120" aria-hidden="true"><use href="#corner"/></svg>
+  <svg class="corner bl" viewBox="0 0 120 120" aria-hidden="true"><use href="#corner"/></svg>
+  <svg class="corner br" viewBox="0 0 120 120" aria-hidden="true"><use href="#corner"/></svg>
 
-        <!-- Four Floral Corners -->
-        <svg class="corner-flourish corner-tl" viewBox="0 0 120 120" aria-hidden="true">
-          <use href="#floralCorner" />
-        </svg>
-        <svg class="corner-flourish corner-tr" viewBox="0 0 120 120" aria-hidden="true">
-          <use href="#floralCorner" />
-        </svg>
-        <svg class="corner-flourish corner-bl" viewBox="0 0 120 120" aria-hidden="true">
-          <use href="#floralCorner" />
-        </svg>
-        <svg class="corner-flourish corner-br" viewBox="0 0 120 120" aria-hidden="true">
-          <use href="#floralCorner" />
-        </svg>
+  <p class="ar bism" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p class="soft">In the name of Allah the most beneficent<br>and the most Merciful</p>
 
-        <!-- Full Bismillah in Arabic -->
-        <p class="bismillah-arabic" lang="ar">
-          بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
-        </p>
+  <svg class="arch" viewBox="0 0 360 80" aria-label="INVITATION">
+    <path id="a" d="M35 66Q180 14 325 66" fill="none"/>
+    <text fill="url(#g)"><textPath href="#a" startOffset="50%" text-anchor="middle">INVITATION</textPath></text>
+  </svg>
 
-        <p class="bismillah">
-          In the name of Allah the most beneficent<br />
-          and the most Merciful
-        </p>
+  <p class="gold">Mr. &amp; Mrs. Abdul Kudush</p>
+  <p class="soft"># 49 1st Floor, 2nd Cross RBI Extension Rajanna Layout, Jayanagar 3rd Block East - 560 011.</p>
 
-        <!-- Arched INVITATION Heading -->
-        <svg class="arch-heading" viewBox="0 0 360 80" aria-label="INVITATION">
-          <defs>
-            <path id="inviteArch" d="M 35,66 Q 180,14 325,66" />
-          </defs>
-          <text>
-            <textPath href="#inviteArch" startOffset="50%" text-anchor="middle">
-              INVITATION
-            </textPath>
-          </text>
-        </svg>
+  <p class="lead">Request the honor of your esteemed presence and blessings with family on the auspicious occasion of the marriage of our son</p>
 
-        <p class="parents-name">Mr. &amp; Mrs. Abdul Kudush</p>
-        <p class="address-line"># 49 1st Floor, 2nd Cross RBI Extension Rajanna Layout, Jayanagar 3rd Block East - 560 011.</p>
+  <h1 class="name">Yarab Baba<small>B.Com</small></h1>
+  <p class="soft">(Paternal Grand S/o Late Mr. Abdul Salam Saheb)<br>(Maternal Grand S/o Late Mr. Abdul Satar Saheb)</p>
 
-        <p class="invite-lead">
-          Request the honor of your esteemed presence<br />
-          and blessings with family on the auspicious<br />
-          occasion of the marriage of our son
-        </p>
+  <p class="with">WITH</p>
 
-        <h1 class="couple-name">
-          Yarab Baba<span class="degree">B.com</span>
-        </h1>
-        <p class="lineage">
-          (Paternal Grand S/o Late Mr. Abdul Salam Saheb)<br />
-          (Maternal Grand S/o Late Mr. Abdul Satar Saheb)
-        </p>
+  <h2 class="name">Hajeera Banu I<small>M.Sc</small></h2>
+  <p class="soft">(D/o Mr. Haji J. R. Ilyas)<br># Muhamathapuram(vill), Velakalnatham (post), Tiruppathur (Taluk), Vellore (D.t) - 635854.</p>
+  <p class="soft">(Paternal Grand D/o Late Mr. -------- Saheb)<br>(Maternal Grand D/o Late Mr. ------- Saheb)</p>
 
-        <p class="with-divider">WITH</p>
+  <svg class="divider" viewBox="0 0 180 24" aria-hidden="true"><use href="#div"/></svg>
 
-        <h2 class="couple-name">
-          Hajeera Banu I<span class="degree">M. Sc</span>
-        </h2>
-        <p class="lineage">(D/o Mr. Haji J. R. Ilyas)</p>
-        <p class="address-line"># Muhamathapuram(vill), Velakalnatham (post), Tiruppathur (Taluk), Vellore (D.t) - 635854.</p>
-        <p class="lineage">
-          (Paternal Grand D/o Late Mr. -------- Saheb)<br />
-          (Maternal Grand D/o Late Mr. ------- Saheb)
-        </p>
+  <p class="gold">Insha Allah</p>
+  <div class="date"><span>Monday</span><span class="day">4</span><span>January 2027</span></div>
 
-        <!-- Small Floral Divider -->
-        <svg class="floral-divider" viewBox="0 0 180 24" aria-hidden="true">
-          <line x1="10" y1="12" x2="72" y2="12" stroke="#b8923d" stroke-width="1.2" />
-          <line x1="108" y1="12" x2="170" y2="12" stroke="#b8923d" stroke-width="1.2" />
-          <circle cx="90" cy="12" r="4" fill="#d4af37" />
-          <circle cx="80" cy="12" r="2.5" fill="#9cc3dd" />
-          <circle cx="100" cy="12" r="2.5" fill="#9cc3dd" />
-        </svg>
+  <div class="count" id="count" aria-label="Time left until the Nikah">
+    <div><b id="d">-</b>Days</div><div><b id="h">-</b>Hours</div><div><b id="m">-</b>Minutes</div><div><b id="s">-</b>Seconds</div>
+  </div>
 
-        <p class="insha-allah">Insha Allah</p>
-        <p class="date-line">on Monday 4th of January 2027</p>
+  <div class="event">
+    <p><span class="gold">Nikah :</span> 11:30 AM</p>
+    <p class="gold">at Masjid-e -------</p>
+    <p class="soft">-----.</p>
+  </div>
 
-        <div class="event-block">
-          <p><strong>Nikah :</strong> 11:30 AM</p>
-          <p class="venue-name">at Masjid-e -------</p>
-          <p class="venue-address">-----.</p>
-        </div>
+  <svg class="divider" viewBox="0 0 180 24" aria-hidden="true"><use href="#div"/></svg>
 
-        <div class="event-block">
-          <p><strong>Valima :</strong> 01-00 PM to 07-00 PM &nbsp;<strong>Dinner :</strong> Thereafter at </p>
-          <p class="venue-name">
-            <a
-              class="venue-link"
-              href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x3bae15002281b64b:0x80c5eb38c4e1d89a?entry=s&sa=X&ved=2ahUKEwjf54yy-OuYAxWsUGwGHbImIMMQ4kB6BAgEEAA&hl=en"
-              target="_blank"
-              rel="noopener noreferrer"
-              title="Open location in Google Maps"
-            >
-              Al Zara Mandi Arabian Restaurant - BTM Layout &#x1F4CD;
-            </a>
-          </p>
-          <p class="venue-address">
-            Bilal Masjid Rd, New Gurappana Palya, Jayanagar 9th Block, Jayanagar, Bengaluru, Karnataka 560 029.
-          </p>
-        </div>
+  <div class="event">
+    <p><span class="gold">Valima :</span> 01:00 PM to 07:00 PM</p>
+    <p><span class="gold">Dinner :</span> Thereafter at</p>
+    <p class="gold"><a href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x3bae15002281b64b:0x80c5eb38c4e1d89a?entry=s&amp;sa=X&amp;ved=2ahUKEwjf54yy-OuYAxWsUGwGHbImIMMQ4kB6BAgEEAA&amp;hl=en" target="_blank" rel="noopener noreferrer">Al Zara Mandi Arabian Restaurant - BTM Layout 📍</a></p>
+    <p class="soft">Bilal Masjid Rd, New Gurappana Palya, Jayanagar 9th Block, Jayanagar, Bengaluru, Karnataka 560 029.</p>
+  </div>
 
-        <p class="compliments">
-          <span class="label">With Best Compliments from :</span><br />
-          Relatives &amp; Friends
-        </p>
-      </div>
-    </section>
-  </main>
+  <div class="actions">
+    <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding+of+Yarab+Baba+and+Hajeera+Banu&amp;dates=20270104T060000Z/20270104T133000Z&amp;details=Nikah+11%3A30+AM%2C+Valima+1+PM+to+7+PM&amp;location=Al+Zara+Mandi+Arabian+Restaurant%2C+BTM+Layout%2C+Bengaluru" target="_blank" rel="noopener noreferrer">Add to calendar</a>
+    <a class="btn" href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x3bae15002281b64b:0x80c5eb38c4e1d89a?hl=en" target="_blank" rel="noopener noreferrer">Directions to Valima</a>
+  </div>
+
+  <div class="dua">
+    <p class="ar" lang="ar">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+    <p>May Allah bless you, shower His blessings upon you, and unite you both in goodness.</p>
+    <p class="gold">Your presence and duas are the greatest gift to us.</p>
+  </div>
+
+  <p><span class="gold">With Best Compliments from :</span><br>Relatives &amp; Friends</p>
+</div>
+</main>
+<script>
+const nikah = new Date("2027-01-04T11:30:00+05:30").getTime();
+function tick() {
+  const t = Math.floor((nikah - Date.now()) / 1000);
+  if (t <= 0) {
+    document.getElementById("count").textContent = t > -86400 ? "Alhamdulillah, the blessed day is here" : "Alhamdulillah for your love and duas";
+    clearInterval(timer);
+    return;
+  }
+  const values = { d: Math.floor(t / 86400), h: Math.floor(t / 3600) % 24, m: Math.floor(t / 60) % 60, s: t % 60 };
+  for (const id in values) {
+    const el = document.getElementById(id);
+    if (el.textContent === String(values[id])) continue;
+    el.textContent = values[id];
+    el.classList.remove("flip");
+    void el.offsetWidth;
+    el.classList.add("flip");
+  }
+}
+const timer = setInterval(tick, 1000);
+tick();
+
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const card = document.querySelector(".card");
+  card.addEventListener("pointermove", e => {
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    card.style.setProperty("--ry", (x - .5) * 10 + "deg");
+    card.style.setProperty("--rx", (.5 - y) * 4 + "deg");
+    card.style.setProperty("--x", x * 100 + "%");
+    card.style.setProperty("--y", y * 100 + "%");
+  });
+  const reset = () => { card.style.setProperty("--rx", "0deg"); card.style.setProperty("--ry", "0deg"); };
+  card.addEventListener("pointerleave", reset);
+  card.addEventListener("pointercancel", reset);
+  for (let i = 0; i < 18; i++) {
+    const petal = document.createElement("i");
+    petal.className = "petal";
+    petal.style.cssText = `left:${Math.random() * 100}%;background:${["#d4af37", "#9cc3dd", "#fff"][i % 3]};animation-duration:${8 + Math.random() * 8}s;animation-delay:-${Math.random() * 14}s`;
+    document.body.appendChild(petal);
+  }
+}
+</script>
 </body>
 </html>
